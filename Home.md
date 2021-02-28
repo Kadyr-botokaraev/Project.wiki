@@ -25,4 +25,4 @@ https://github.com/Kadyr-botokaraev/Project.git
 
 Контакты: 
 1. [VK](https://vk.com/botokaraev/VK).
-2. [Почта](botokaraevkadyr@gmail.com/Почта).
+2. [Telegram](https://t.me/botokaraev/Telegram).
