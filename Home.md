@@ -21,7 +21,7 @@ https://github.com/Kadyr-botokaraev/Project.git
 
 ### Информация об авторе сайта:
 
-[Botokaraev](https://github.com/Kadyr-botokaraev/Botokaraev) является автором, который также работает над проектом. Можно обращаться по вопросам, касающиеся проекту.
+https://github.com/Kadyr-botokaraev является автором, который также работает над проектом. Можно обращаться по вопросам, касающиеся проекту.
 
 Контакты: 
 1. [ВК](https://vk.com/botokaraev/ВК).
