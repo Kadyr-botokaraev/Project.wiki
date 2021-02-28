@@ -24,5 +24,5 @@ https://github.com/Kadyr-botokaraev/Project.git
 [Kadyr Botokaraev](https://github.com/Kadyr-botokaraev/Kadyr/Botokaraev) является автором, который также работает над проектом. Можно обращаться по вопросам, касающиеся проекту.
 
 Контакты: 
-1. [ВК](https://vk.com/botokaraev/ВК).
+1. [VK](https://vk.com/botokaraev/VK).
 2. [Почта](botokaraevkadyr@gmail.com/Почта).
