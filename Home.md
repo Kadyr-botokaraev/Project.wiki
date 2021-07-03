@@ -27,7 +27,7 @@
 
 Ссылка на репозиторий:
 
-https://github.com/Kadyr-botokaraev/Project.git
+[Репозиторий](https://github.com/Kadyr-botokaraev/Project.git/Репозиторий)
 
 
 ### Информация об авторе сайта:
